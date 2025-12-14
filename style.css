@@ -1,0 +1,130 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(180deg, #1D130A 0%, #3A2310 100%);
+  color: #EDE7DF;
+}
+
+.app {
+  max-width: 420px;
+  margin: auto;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  letter-spacing: 0.5px;
+}
+
+.header p {
+  font-size: 14px;
+  color: #777;
+}
+
+.card {
+  background: #1F1A16;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  margin-bottom: 18px;
+}
+
+.info {
+  font-size: 13px;
+  color: #777;
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 12px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #3A2C22;
+  font-size: 14px;
+  background: #2A221B;
+  color: #F2E9E4;
+}
+
+input:focus {
+  outline: none;
+  border-color: #FFB74D;
+  box-shadow: 0 0 0 3px rgba(255,183,77,0.18);
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(180deg, #FFC46B 0%, #FFA000 100%);
+  color: #1D130A;
+  border: none;
+  border-radius: 14px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Result */
+.result-card {
+  display: none;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.result-card b {
+  color: #FFB74D;
+}
+
+/* Map */
+.map-card {
+  display: none;
+  height: 280px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #1F1A16;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+/* Suggestions */
+.suggestions {
+  list-style: none;
+  padding: 0;
+  margin: 4px 0 0 0;
+  position: absolute;
+  width: 100%;
+  background: #241B13;
+  border-radius: 10px;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+  max-height: 160px;
+  overflow-y: auto;
+  z-index: 10;
+}
+
+.suggestions li {
+  padding: 10px;
+  font-size: 13px;
+  cursor: pointer;
+  color: #EDE7DF;
+}
+
+.suggestions li:hover {
+  background: rgba(255,183,77,0.08);
+}

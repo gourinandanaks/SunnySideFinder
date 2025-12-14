@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SunnySide Finder</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+  <!-- App CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="app">
+
+    <header class="header">
+      <h1>🌞 SunnySideFinder</h1>
+      <p>Choose the cooler side of your journey</p>
+    </header>
+
+    <section class="card input-card">
+      <div class="info">
+        <span id="day"></span> •
+        <span id="date"></span> •
+        <span id="time"></span>
+      </div>
+
+      <div class="input-group">
+        <input id="from" placeholder="Starting location"
+          oninput="searchLocation(this.value, 'from')" autocomplete="off" />
+        <ul class="suggestions" id="from-list"></ul>
+      </div>
+
+      <div class="input-group">
+        <input id="to" placeholder="Destination"
+          oninput="searchLocation(this.value, 'to')" autocomplete="off" />
+        <ul class="suggestions" id="to-list"></ul>
+      </div>
+
+      <button onclick="findSunnySide()">Find Sunny Side</button>
+    </section>
+
+    <section id="result" class="card result-card"></section>
+    <section id="map" class="map-card"></section>
+
+  </div>
+
+  <!-- Libraries -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/suncalc/suncalc.js"></script>
+
+  <!-- App Script -->
+  <script src="script.js"></script>
+</body>
+</html>
